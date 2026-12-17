@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0231-power-of-two) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2413-smallest-even-multiple) |
@@ -94,4 +95,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0231-power-of-two) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
