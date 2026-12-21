@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [3340-check-balanced-string](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/3340-check-balanced-string) |
 ## Greedy
 |  |
 | ------- |
