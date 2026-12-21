@@ -7,4 +7,7 @@ class Solution:
                 even += int(num[i])
             else:
                 odd += int(num[i])
-        return even == odd
+        if even == odd:
+            return True
+        else:
+            return False
