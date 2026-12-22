@@ -1,5 +1,12 @@
 class Solution:
     def numberOfPairs(self, nums: list[int]) -> list[int]:
+        # seen = set(nums)
+        
+
+
+
+
+
         pairs = 0
         remaining = 0
 
