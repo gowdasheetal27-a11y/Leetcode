@@ -144,4 +144,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0257-binary-tree-paths](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0257-binary-tree-paths) |
+## Database
+|  |
+| ------- |
+| [0607-sales-person](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0607-sales-person) |
 <!---LeetCode Topics End-->
