@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0016-3sum-closest) |
+| [0055-jump-game](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0055-jump-game) |
 | [0495-teemo-attacking](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0495-teemo-attacking) |
 | [0848-shifting-letters](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0848-shifting-letters) |
 | [1051-height-checker](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1051-height-checker) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0055-jump-game) |
 | [0680-valid-palindrome-ii](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0680-valid-palindrome-ii) |
 ## Prefix Sum
 |  |
@@ -156,4 +158,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1346-check-if-n-and-its-double-exist](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0055-jump-game](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0055-jump-game) |
 <!---LeetCode Topics End-->
