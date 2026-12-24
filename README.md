@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0043-multiply-strings) |
 | [0495-teemo-attacking](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0495-teemo-attacking) |
 | [1518-water-bottles](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1518-water-bottles) |
 | [2460-apply-operations-to-an-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2460-apply-operations-to-an-array) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0043-multiply-strings) |
 | [0231-power-of-two](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0326-power-of-three) |
 | [1518-water-bottles](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1518-water-bottles) |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0043-multiply-strings) |
 | [0257-binary-tree-paths](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0459-repeated-substring-pattern](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0459-repeated-substring-pattern) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
