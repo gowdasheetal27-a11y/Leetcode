@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0043-multiply-strings) |
 | [0495-teemo-attacking](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0495-teemo-attacking) |
+| [0844-backspace-string-compare](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1518-water-bottles](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1518-water-bottles) |
 | [2460-apply-operations-to-an-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2460-apply-operations-to-an-array) |
 ## Sorting
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0016-3sum-closest) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0680-valid-palindrome-ii) |
+| [0844-backspace-string-compare](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2460-apply-operations-to-an-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2460-apply-operations-to-an-array) |
@@ -82,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0680-valid-palindrome-ii) |
 | [0686-repeated-string-match](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0686-repeated-string-match) |
+| [0844-backspace-string-compare](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0844-backspace-string-compare) |
 | [0848-shifting-letters](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0848-shifting-letters) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1844-replace-all-digits-with-characters](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
@@ -189,4 +192,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0214-shortest-palindrome) |
+## Stack
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
