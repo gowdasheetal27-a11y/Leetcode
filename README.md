@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0043-multiply-strings) |
 | [0495-teemo-attacking](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0495-teemo-attacking) |
 | [0844-backspace-string-compare](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0844-backspace-string-compare) |
+| [1103-distribute-candies-to-people](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1103-distribute-candies-to-people) |
 | [1518-water-bottles](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1518-water-bottles) |
 | [2460-apply-operations-to-an-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2460-apply-operations-to-an-array) |
 ## Sorting
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0043-multiply-strings) |
 | [0231-power-of-two](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0326-power-of-three) |
+| [1103-distribute-candies-to-people](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1103-distribute-candies-to-people) |
 | [1518-water-bottles](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1518-water-bottles) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
