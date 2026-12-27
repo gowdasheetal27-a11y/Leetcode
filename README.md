@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0007-reverse-integer) |
 | [0043-multiply-strings](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0043-multiply-strings) |
 | [0231-power-of-two](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0326-power-of-three) |
