@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0007-reverse-integer) |
+| [0012-integer-to-roman](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0012-integer-to-roman) |
 | [0043-multiply-strings](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0043-multiply-strings) |
 | [0231-power-of-two](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0326-power-of-three) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0012-integer-to-roman) |
 | [0043-multiply-strings](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0043-multiply-strings) |
 | [0214-shortest-palindrome](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0214-shortest-palindrome) |
 | [0257-binary-tree-paths](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0257-binary-tree-paths) |
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0012-integer-to-roman) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
