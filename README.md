@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1822-sign-of-the-product-of-an-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2413-smallest-even-multiple) |
+| [2443-sum-of-number-and-its-reverse](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2443-sum-of-number-and-its-reverse) |
 ## Number Theory
 |  |
 | ------- |
@@ -202,4 +203,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0844-backspace-string-compare) |
+## Enumeration
+|  |
+| ------- |
+| [2443-sum-of-number-and-its-reverse](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2443-sum-of-number-and-its-reverse) |
 <!---LeetCode Topics End-->
