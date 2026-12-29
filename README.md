@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0175-combine-two-tables](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0175-combine-two-tables) |
 | [0607-sales-person](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0607-sales-person) |
 ## Binary Search
 |  |
