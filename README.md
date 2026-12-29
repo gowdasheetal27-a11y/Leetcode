@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0016-3sum-closest) |
 | [0055-jump-game](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0055-jump-game) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0495-teemo-attacking](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0495-teemo-attacking) |
 | [0848-shifting-letters](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0848-shifting-letters) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0222-count-complete-tree-nodes](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0226-invert-binary-tree) |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0110-balanced-binary-tree) |
 | [0222-count-complete-tree-nodes](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0226-invert-binary-tree) |
@@ -213,4 +216,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2443-sum-of-number-and-its-reverse](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2443-sum-of-number-and-its-reverse) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 <!---LeetCode Topics End-->
