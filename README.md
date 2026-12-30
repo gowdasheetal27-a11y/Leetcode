@@ -216,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0155-min-stack](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0155-min-stack) |
 | [0844-backspace-string-compare](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0844-backspace-string-compare) |
 ## Enumeration
 |  |
@@ -229,4 +230,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
