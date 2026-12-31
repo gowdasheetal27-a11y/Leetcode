@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1103-distribute-candies-to-people](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1103-distribute-candies-to-people) |
 | [1518-water-bottles](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1518-water-bottles) |
 | [2460-apply-operations-to-an-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2460-apply-operations-to-an-array) |
+| [3894-traffic-signal-color](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2413-smallest-even-multiple) |
 | [2443-sum-of-number-and-its-reverse](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2443-sum-of-number-and-its-reverse) |
+| [3894-traffic-signal-color](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3340-check-balanced-string](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/3340-check-balanced-string) |
+| [3894-traffic-signal-color](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
