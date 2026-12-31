@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1822-sign-of-the-product-of-an-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1051-height-checker](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1051-height-checker) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 ## Bubble Sort
 |  |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1832-check-if-the-sentence-is-pangram](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1844-replace-all-digits-with-characters](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3340-check-balanced-string](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/3340-check-balanced-string) |
@@ -144,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1346-check-if-n-and-its-double-exist](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 ## Bit Manipulation
 |  |
