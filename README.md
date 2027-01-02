@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2085-count-common-words-with-one-occurrence](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [3340-check-balanced-string](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/3340-check-balanced-string) |
 | [3894-traffic-signal-color](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Greedy
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0055-jump-game](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0055-jump-game) |
 | [0680-valid-palindrome-ii](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/0680-valid-palindrome-ii) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2443-sum-of-number-and-its-reverse](https://github.com/gowdasheetal27-a11y/Leetcode/tree/master/2443-sum-of-number-and-its-reverse) |
 ## Divide and Conquer
 |  |
